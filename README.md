@@ -28,7 +28,7 @@ Each case study includes:
 | 07 | **FedEx (Paradox AI)** | Chatbot `"Hyderbad"` typo & JD `"Weite"` error | Low-Medium | Tosca Master Data String Validation |
 | 08 | **Deloitte TalentOnDemand** | Global CSS `text-transform: capitalize` (`"Deloitte'S"`) & spinner mismatch | Low-Medium | Tosca Computed CSS & Attribute Check |
 | 09 | **Sivett (WhatsApp Flows)** | Future notice period LWD rejected on optional field | High | Tosca Boundary Value Analysis (BVA) |
-| 10 | **Avenue Expand (ATS)** | Unhandled HTTP 500 & raw Axios error exposure | High | Tosca UI + REST API Schema Verification |
+| 10 | **RippleHire (ATS)** | Unhandled HTTP 500 & raw Axios error exposure | High | Tosca UI + REST API Schema Verification |
 
 ---
 
